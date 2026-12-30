@@ -1,8 +1,13 @@
-# 四姑娘山 · 中国山岳三维志
+# 四姑娘山 · 中国山岳三维志 ｜ Mount Siguniang
 
-[在线游览](https://ironadd.github.io/siguniangshan-3d/) · [下载 Blender 和 GLB](https://github.com/ironadd/siguniangshan-3d/releases/latest/download/siguniangshan-3d-models.zip) · [地形数据许可](public/DATA.txt)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/siguniangshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/siguniangshan-3d/releases/latest/download/siguniangshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![从猫鼻梁的经幡与石垒前眺望四峰，场景渲染](docs/preview.jpg)
+在猫鼻梁看四峰并立，循栈道穿过双桥沟、长坪沟与海子沟。<br>
+[Compare the four summits from Maobiliang](https://ironadd.github.io/siguniangshan-3d/#maobiliang/walk/1/0) above the prayer flags. Descend into Shuangqiao Valley for the larch forest and lakeside boardwalks.
+
+[![从猫鼻梁的经幡与石垒前眺望四峰，场景渲染](docs/preview.jpg)](https://ironadd.github.io/siguniangshan-3d/)
+
+[地形数据许可](public/DATA.txt)
 
 从猫鼻梁向东北看，石垒上的彩幡后面是四座山峰。左侧的幺妹峰最高，岩壁上有向下延伸的雪沟。往右看，三峰、二峰和大峰逐渐降低。沿双桥沟进入落叶松林，可以从白塔旁的栈道走到草甸，在四姑娜措看伸出水面的枯树。长坪沟的木道经过斯古拉寺，沿溪流通往枯树滩。海子沟的锅庄坪又能从另一侧看到山脊。
 
@@ -60,3 +65,21 @@ blender -b --factory-startup -P tools/blender_scene.py -- --glb exports/sigunian
 ## 许可
 
 原创代码与自建模型采用 [MIT](LICENSE)。Three.js 许可见 [THREE-LICENSE.txt](public/THREE-LICENSE.txt)。高程数据和含有地形的模型适用 [Copernicus 数据条款](public/DATA.txt)，再分发时请保留数据来源、许可和免责说明。
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/daocheng-yading-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/daocheng-yading.webp" alt="稻城亚丁 · Daocheng Yading"><br><strong>稻城亚丁</strong><br><sub>Daocheng Yading</sub></a><br><a href="https://github.com/ironadd/daocheng-yading-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/gonggashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/gonggashan.webp" alt="贡嘎山 · Mount Gongga"><br><strong>贡嘎山</strong><br><sub>Mount Gongga</sub></a><br><a href="https://github.com/ironadd/gonggashan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/jiuzhaigou-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/jiuzhaigou.webp" alt="九寨沟 · Jiuzhaigou"><br><strong>九寨沟</strong><br><sub>Jiuzhaigou</sub></a><br><a href="https://github.com/ironadd/jiuzhaigou-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
